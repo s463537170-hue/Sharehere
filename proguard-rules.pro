@@ -1,0 +1,2 @@
+-keep class com.airlink.share.model.** { *; }
+-keep class com.google.zxing.** { *; }
