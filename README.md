@@ -8,13 +8,10 @@ Complete native Android (Kotlin + Jetpack Compose) project featuring:
 - **Explicit Receiver Consent** modal with key fingerprint verification.
 - **Pause, Resume & Auto-Recovery** with 64 KB chunked streaming and multi-device broadcasting.
 
-## How to Build the Installable `.apk` (No Programming Experience Needed)
+## Build an installable `.apk` with GitHub
 
-1. **Install Android Studio** (free from `https://developer.android.com/studio`) on Windows, Mac, or Linux.
-2. **Unzip** `AIRLINK-Android-Project.zip` to a folder on your computer.
-3. Open **Android Studio** → click **Open** → select the unzipped `AIRLINK` folder.
-4. Wait 1–3 minutes for Android Studio to automatically download Gradle and Android dependencies (progress bar at the bottom right).
-5. In the top menu bar, click:
-   **Build → Generate App Bundles or APKs → Build APK(s)**
-6. When the notification **"APK(s) generated successfully"** appears in the bottom right, click **locate** — your installable `app-debug.apk` is inside `app/build/outputs/apk/debug/`.
-7. Copy `app-debug.apk` to your Android phone(s) and tap it to install (enable *Install unknown apps* if prompted).
+GitHub Actions builds a debug APK on every push to `main`, pull request, or manual run.
+
+To download it, open the repository's **Actions** tab, select **Build Android APK**, then open a successful run and download the `sharehere-debug-apk` artifact. Extract the artifact and install `app-debug.apk` on an Android device. This is a debug build and is not signed for Play Store publishing.
+
+To build locally, open the repository in Android Studio and run the `:app:assembleDebug` Gradle task. The APK is created at `app/build/outputs/apk/debug/app-debug.apk`.
